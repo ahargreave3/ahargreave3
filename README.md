@@ -1,106 +1,115 @@
-![agh3 Technology Partners — Selected Work](assets/selected-work.png)
+![agh3 Technology Partners: Selected Work](assets/selected-work.png)
 
-# agh3 Technology Partners
+# Systems I build, and run my own business on
 
-**Fractional CTO for Midwest businesses deciding what AI should and should not do.**
+**Andrew G. Hargreave III · agh3 Technology Partners**
+Fractional CTO for Midwest businesses deciding what AI should and should not do.
 
-I design, build and operate practical software and AI for small and mid-sized companies — especially manufacturers and distributors running on systems everyone has learned to work around. Everything below is in daily use: some of it runs a Midwest manufacturer, the rest runs my own business.
+Everything on this page is in daily use. Some of it runs a Midwest manufacturer. The rest runs my own practice, because I put AI to work on my own business before I recommend it for yours.
 
-- **AI in production, not in slides.** Agents ship real code, reports and documents every day.
-- **Private by default.** Sensitive data stays on local models, in your building.
-- **A human signs off.** No AI change reaches production without an approval.
+**Three rules on every build**
+- AI in production, not in slides
+- Sensitive data stays on local models, in your building
+- No AI change reaches production without a human approval
 
----
-
-## 01 · The agh3 Agent Platform
-
-*I run AI on my own business before I recommend it to anyone else.* Each piece is also a pattern I deploy for clients, with the guardrails already proven.
-
-### ⭐ Software Factory — a ticket in, a reviewed pull request out
-Label an issue "ready for agent" and walk away. A team of AI agents decides whether the request is clear enough to build, writes a testable spec, builds it, runs the real test suite, and sends the change through independent security, code-quality and data-safety reviews scaled to its risk. The output is a pull request with a live preview and a one-click deploy. Nothing merges until a person says so.
-
-```
-Issue → Intake & risk rating → Spec → Build → Test gate → Review lenses → Approval → Human merge & deploy
-```
-
-**Impact:** a small team gets a supervised developer that works the backlog overnight, with every change tested, reviewed and auditable — without hiring ahead of revenue. *In production, and deployed for a manufacturing client.*
-
-### ⭐ Hermes + Claude — an AI team that runs the business and builds its software
-
-| Hermes · operates | Claude · builds | Shared · one brain |
-|---|---|---|
-| A self-hosted agent team that is always on. It handles operations, scheduling, follow-ups and back-office work through Slack. | Claude Code and the Claude-powered Software Factory handle the engineering: specs, code, reviews and pull requests. | Both follow the same version-controlled rulebook and share one memory, so what one learns the other knows. Releases pass the same approval gate. |
-
-A chief-of-staff agent routes work to specialist desks: systems admin, development, IT services, finance, marketing, product-venture ops, property ops and a personal assistant. Each desk has its own role, tools and Slack channel. Desks hand work to each other as cards on a shared board and run scheduled jobs such as the weekday morning brief and meeting analysis.
-
-**Run like production infrastructure:**
-- Starts on its own at boot, before anyone logs in. A boot beacon posts to Slack only after it confirms the agent is actually answering.
-- An external watchdog checks every few minutes and restarts anything stuck.
-- Slack health checks catch the case where the gateway says "healthy" but the connection is dead.
-- Updates run in a maintenance window, followed by checks after each update.
-- Secrets come from a self-hosted vault through a custom plugin and are never stored in config.
-- It answers to one owner: only the owner's identity can command it.
-- One version-controlled team file defines every desk, channel and permission, and a script verifies it.
-- Every failure we have hit has a runbook.
-
-**Impact:** a back office that works around the clock and a development team that delivers overnight, with each tool used for the work it does best. *In production, and also running on a client's on-site AI server.*
-
-| System | What it does | Business impact |
-|---|---|---|
-| **AI Operating System** | One version-controlled rulebook and knowledge base that every AI tool (Claude, Codex, a Slack agent, desktop assistants) follows. | AI tools stop contradicting each other; know-how outlives any vendor or chat window. |
-| **Release Gate** | The only path to production: a change ships only with evidence attached and a one-word human approval. Agents can propose, never approve. | Human-in-the-loop change control with a full audit trail. |
-| **Finance Routing Gate** | Classifies every request by sensitivity before a model sees it. Financial and personal data can only reach approved local models; no audit record, no call. | Use AI on the books without sending them to a public cloud model. |
-| **Meeting Intelligence & SaaS Exit** | Recordings, notes and email land in one store; a local model extracts decisions, actions and open questions. Knowledge moved off a SaaS workspace into owned, Git-backed notes. | Nothing said in a meeting gets lost, transcripts stay private, and a rising subscription is gone. |
-| **Shared Agent Memory** | A self-hosted memory service shared by every agent on every machine; the repo stays the source of truth. | No re-explaining the business to each new AI session. |
-| **Agent OS Dashboard** | Tasks, an approvals queue and notifications for all agent work; a scoped view becomes a client project board. | See what every agent is doing and what is waiting on a human. |
-| **Private Cloud & Local AI** | Self-hosted Git, password vault, workflow automation, storage, firewall and a local model server. | Predictable cost, data ownership, no per-seat SaaS creep. |
+*Client names omitted; references available when appropriate.*
 
 ---
 
-## 02 · Case study: extending a decades-old ERP instead of replacing it
+## The agh3 agent platform: AI that runs my practice every day
 
-**Client:** US industrial manufacturer (fluid-power components, Midwest) · **Role:** Fractional CTO — strategy, architecture, build and operations
+The agent setup that runs agh3 day to day. Each piece is also a pattern I deploy for clients, with the guardrails already proven.
 
-The client ran a legacy EVO~ERP that staff worked around every day. A full ERP replacement was planned, then shelved as too costly and disruptive. Instead: keep the ERP as the system of record, build fast read-only tools around it, add private AI on site, and deliver it all through the Software Factory.
+### ⭐ The Software Factory: a ticket in, a reviewed pull request out
 
-| System | Status | What it does | Business impact |
+Label a request "ready for agent" and walk away. A team of AI agents decides whether the request is clear enough to build, writes a testable spec, builds it, runs the real test suite, and sends the change through independent security, code quality and data safety reviews, scaled to the risk of the change. The result is a pull request with a live preview and a one-click deploy. Nothing merges until a person says so.
+
+```
+Request → Intake and risk rating → Spec → Build → Test gate → Review lenses → Approval → Human merge and deploy
+```
+
+**Result:** a small team gets a supervised developer that works through the backlog overnight. Every change is tested, reviewed and auditable, without hiring ahead of revenue. In production for my practice and deployed for a manufacturing client.
+
+### ⭐ Hermes and Claude: an AI team that runs the business and builds its software
+
+| Hermes operates | Claude builds | One shared brain |
+|---|---|---|
+| A self-hosted agent team that is always on. It handles operations, scheduling, follow-ups and back-office work through Slack, on desktop or phone. | Claude Code and the Claude-powered Software Factory handle the engineering: specs, code, reviews and pull requests. | Both follow the same version-controlled rulebook and share one memory, so what one learns the other knows. Releases pass the same approval gate. |
+
+A chief-of-staff agent routes work to specialist desks for systems administration, development, IT services, finance, marketing, each venture, and a personal assistant. Each desk has its own role, tools and Slack channel. Desks hand work to each other as cards on a shared board and run scheduled jobs such as a weekday morning brief and meeting analysis.
+
+**Run like production infrastructure**
+- Starts on its own at boot, before anyone logs in, and reports in only after it confirms the agent is answering
+- An external watchdog checks every few minutes and restarts anything stuck
+- Slack health checks catch a gateway that says "healthy" while its connection is dead
+- Updates run in a maintenance window, with checks after each one
+
+**Secure and accountable**
+- Secrets come from a self-hosted password vault and are never stored in config
+- It answers to one owner; nobody else can command it
+- One version-controlled file defines every desk, channel and permission, and a script verifies it
+- Every failure I have hit has a written runbook
+
+**Result:** a back office that works around the clock and a development team that delivers overnight, with each tool doing the work it does best. Also running on a client's on-site AI server.
+
+### More of the platform
+
+| System | What it does | Result |
+|---|---|---|
+| **AI operating system** | One version-controlled rulebook and knowledge base that every AI tool follows, with a shared memory every agent can recall from on any machine. | AI tools stop contradicting each other, and the know-how outlives any one vendor or chat window. |
+| **Release gate** | The only path to production. A change ships only when it carries evidence, meaning tests, the exact version and rollout steps, and the owner approves it in one word. Agents can propose. They can never approve. | AI speed with human change control and a full audit trail. |
+| **Finance routing gate** | Every request is classified by sensitivity before any model sees it. Financial and personal data can reach only approved local models. Anything unclassified is treated as most sensitive, and if the audit record cannot be written, the call does not happen. | AI on the books without sending the books to a public model. |
+| **Meeting intelligence and a SaaS exit** | Recordings, notes and email land in one store, and a local model pulls out decisions, actions and open questions. The whole knowledge base moved off a SaaS workspace into notes I own. | Nothing said in a meeting gets lost, confidential transcripts stay in the building, and a rising subscription is gone. |
+| **Agent dashboard** | One board for agent work: tasks, an approvals queue and notifications. A scoped view of it gives each client their own project board. | I can see what every agent is doing and what is waiting on a person. |
+| **Private cloud and local AI** | Self-hosted source control, password vault, workflow automation, storage, firewall and a local model server. The small-business private cloud everything above runs on. | Predictable cost, data ownership, and no per-seat SaaS creep. |
+
+---
+
+## Client case study: extending a 30-year-old ERP instead of replacing it
+
+A Midwest manufacturer of fluid-power components runs EVO~ERP, a system staff had learned to work around. A full ERP replacement was planned, then shelved as too costly and too disruptive. As fractional CTO, I kept the ERP as the system of record and built around it: fast read-only tools, private AI on site, and everything delivered through the Software Factory.
+
+| System | Status | What it does | Result |
 |---|---|---|---|
-| **ERP Insight Portal** | ✅ Production | Read-only web app with a live dashboard of bookings, open orders, late lines and shortages, plus the lookups and reports the ERP never offered — build-ability from stock, reorder, aging, sales growth — all exportable to Excel. | Answers in seconds instead of a stack of ERP screens, with zero risk to ERP data. |
-| **Pricing Integrity Audit** | ✅ Production | Weekly automated report of customers whose shipping records carry different discounts or ship methods than their billing records. | Surfaced a large, invisible backlog of mispriced accounts and stops new ones. |
-| **Catalog Rebuilt by Vision AI** | ✅ Production | The catalog's design files were lost; a local vision model read the surviving PDF back into a product database, cross-checked against the ERP. Staff edit in a web app; the print-ready book regenerates in minutes. | A document that could only be retyped is now living data for print, web and ERP. |
-| **Product Photo Station** | ✅ Production | Shoot on a phone or DSLR, tag the part number, and get background-removed print, web and transparent images automatically. | Ends hand cropping, resizing and renaming in Photoshop. |
-| **On-Site AI Server** | 🟢 Staff rollout | On-premises AI workstation with local models, a staff chat portal with company knowledge bases, and private web search. | Sanctioned AI for every employee; company data never leaves the building. |
-| **Online Ordering with ERP Sync** | 🟡 Launching Q1 2027 | New storefront fed by the catalog database, price and stock synced from the ERP, card checkout and live shipping rates; orders formatted for paste into the ERP. | A current self-serve catalog and an end to re-keying web orders. |
-| **Bank Reconciliation** | 🟡 In design | Upload the bank statement; deposits match to ERP cash receipts, exceptions are flagged, and the month is signed off. | Month-end close becomes exception review instead of tick-and-tie. |
-| **Client Project Board** | ✅ Production | The owner sees every project and files new requests from a card, straight into the Software Factory. | Full transparency and a direct line from idea to delivery. |
-| **Monitoring & Runbooks** | ✅ Production | Uptime and server monitoring with alerts, as-built docs and recovery runbooks, and a sandbox ERP copy for safe testing. | Problems seen before staff report them; IT no longer lives in one person's head. |
+| **ERP insight portal** | ✅ In production | A live dashboard of bookings, open orders, late lines and shortages, plus the lookups and reports the ERP never gave staff, from build-ability out of stock to reorder, aging and sales growth. | Answers in seconds instead of a stack of ERP screens, with nothing written back to the ERP. |
+| **Pricing integrity audit** | ✅ In production | A weekly automated report of customers whose shipping records carry different discounts or ship methods than their billing records, a mismatch that silently misprices orders at entry. | Surfaced a large, previously invisible backlog of mispriced accounts and keeps new ones from slipping through. |
+| **Product catalog rebuilt by vision AI** | ✅ In production | The catalog's design files were lost and only a PDF survived. A local vision model read it back into a product database, checked against the ERP. Staff edit parts and photos in a web app, and the print-ready book regenerates in minutes. | A document that could only be retyped is now one source of data for print, web and the ERP. |
+| **Product photo station** | ✅ In production | Shoot a part on a phone or camera, tag it with its part number, and the system removes the background and saves print, web and transparent versions, with review and re-shoot tracking. | No more hand cropping, resizing and renaming in Photoshop. |
+| **On-site AI server** | 🟢 Built, rolling out to staff | One on-premises AI server running local models, a staff chat portal with company knowledge bases, and private web search. | Approved, safe AI for every employee instead of quiet use of public chatbots, with company data never leaving the building. |
+| **Online ordering with ERP sync** | 🟡 Launching Q1 2027 | A rebuilt storefront fed by the new catalog database, with price and stock synced from the ERP, card checkout and live shipping rates. Web orders arrive in the ERP's own field order, ready to paste. | A current, self-serve catalog for customers and an end to retyping web orders. |
+| **Bank reconciliation** | 🟡 In design | Upload the month's bank statement and the system matches deposits to ERP cash receipts, flags anything on only one side, and records the month's sign-off. | Month-end close becomes a review of exceptions instead of a manual tick-and-tie. |
+| **Client project board** | ✅ In production | The owner sees every project and task on a simple board and can file a new request from a card. It flows straight into the Software Factory, with no developer tools or accounts needed. | Full visibility into the work, and a direct line from idea to delivery. |
+| **Monitoring and runbooks** | ✅ In production | Uptime and server monitoring with push and email alerts, written documentation and recovery runbooks for every server, the firewall and backups, and a sandbox copy of the ERP for safe testing. | Problems get seen before staff report them, and the IT setup no longer lives in one person's head. |
 
 ---
 
-## 03 · Small-business operations apps
+## Small-business operations apps: purpose-built tools where off-the-shelf did not fit
 
-| System | What it does | Business impact |
+| System | What it does | Result |
 |---|---|---|
-| **Short-Term Rental Operations Tracker** | Reservations synced from the booking platform, turnover calendar, cleaner roster with payouts, guest lists and printable schedules. | One screen to run a rental property instead of spreadsheets and texts. |
-| **Prospect Pipeline & Email-Security Check** | Researched prospects load into a self-hosted CRM, verified on write, with an email-security DNS check for each. | Targeted outreach that opens with something useful, on a CRM the business owns. |
+| **Short-term rental operations tracker** | Reservations synced from the booking platform, a turnover calendar, a cleaner roster with payout totals, guest mailing lists and printable schedules, plus a feed into the owner's morning brief. | One screen for running a rental property instead of spreadsheets and texts. |
+| **Prospect pipeline with an email security check** | Researched prospects load into a self-hosted CRM and are checked as they are saved. A built-in review of each prospect's email security DNS records gives every first call something useful to offer. | Targeted outreach that opens with value, on a CRM the business owns. |
 
 ---
 
-## How I build
+## How I build: five rules behind every system on this page
 
 1. **Extend before you replace.** Get value from the systems you already own first.
-2. **Read-only first.** New tools look before they touch; writes come later, behind tests.
+2. **Read-only first.** New tools look before they touch. Writes come later, behind tests.
 3. **Private by default.** Sensitive data goes to local models or nowhere.
-4. **A human approves.** AI proposes; people decide what ships.
-5. **You own it.** Your code, your data, your servers — documented.
+4. **A human approves.** AI proposes. People decide what ships.
+5. **You own it.** Your code, your data, your servers, documented.
 
 ## Toolbox
 
-`Python` · `FastAPI` · `Node.js` · `Next.js` · `Vue` · `Claude & Codex agents` · `MCP` · `Ollama` · `LiteLLM` · `Open WebUI` · `n8n` · `Docker` · `Proxmox` · `TrueNAS` · `Actian PSQL` · `SQLite` · `WooCommerce` · `Stripe` · `Forgejo CI`
+`Python` · `FastAPI` · `Node.js` · `Next.js` · `Vue` · `Claude Code` · `Hermes agent` · `MCP` · `Ollama` · `LiteLLM` · `Open WebUI` · `n8n` · `Docker` · `Proxmox` · `TrueNAS` · `Actian PSQL` · `SQLite` · `WooCommerce` · `Stripe` · `Forgejo CI`
 
 ---
 
-**Have a system everyone works around?** Let's talk about what AI should — and should not — do in your business.
-[Book a conversation](https://zoom.agh3.com) · [agh3.com](https://agh3.com) · [LinkedIn](https://www.linkedin.com/in/ahargreave)
+### Have a system everyone works around?
 
-<sub>Client work is shown anonymized. Most code is private to clients; walkthroughs available on request.<br>© 2026 agh3 IT Services LLC d/b/a agh3 Technology Partners</sub>
+A 30-minute discovery call costs nothing. You will leave with a clearer read on what to build, what to keep, and where AI belongs in your business.
+
+**[Book a discovery call](https://zoom.agh3.com)** · [agh3.com](https://agh3.com) · [LinkedIn](https://www.linkedin.com/in/ahargreave)
+
+<sub>© 2026 agh3 IT Services LLC d/b/a agh3 Technology Partners · Serving clients remotely, primary presence in the Chicago area.</sub>
